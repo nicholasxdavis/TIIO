@@ -1,0 +1,134 @@
+{
+  "name": "tiio-offline-media",
+  "version": "1.0.0",
+  "description": "A beautiful, offline-first media player for music and videos",
+  "main": "electron/main.js",
+  "author": {
+    "name": "TIIO",
+    "email": "support@tiio.app"
+  },
+  "homepage": "https://github.com/yourusername/tiio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/tiio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/tiio/issues"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "electron:dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && cross-env NODE_ENV=development electron .\"",
+    "electron:build": "electron-builder",
+    "electron:build:win": "electron-builder --win",
+    "electron:build:mac": "electron-builder --mac",
+    "electron:build:linux": "electron-builder --linux",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{js,json,css,md}\"",
+    "format:check": "prettier --check \"**/*.{js,json,css,md}\"",
+    "clean": "rimraf dist release",
+    "lint:ci": "eslint . --max-warnings=0",
+    "check": "npm run lint:ci && npm run format:check",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "keywords": [
+    "media",
+    "player",
+    "offline",
+    "electron"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "4.52.5",
+    "autoprefixer": "^10.4.16",
+    "concurrently": "^8.2.2",
+    "cross-env": "^7.0.3",
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "eslint": "^8.56.0",
+    "postcss": "^8.4.32",
+    "prettier": "^3.1.1",
+    "rimraf": "^5.0.5",
+    "tailwindcss": "^3.4.0",
+    "vite": "^5.0.10",
+    "wait-on": "^7.2.0"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "7.1.0",
+    "dexie": "^3.2.4",
+    "howler": "^2.2.4",
+    "jquery": "^3.7.1",
+    "lodash": "^4.17.21",
+    "lucide": "0.446.0",
+    "marked": "16.4.1",
+    "music-metadata": "^7.14.0",
+    "plyr": "^3.7.8"
+  },
+  "build": {
+    "appId": "com.tiio.offlinemedia",
+    "productName": "TIIO",
+    "copyright": "Copyright © 2025",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "index-full.html",
+      "fonts/**/*",
+      "ui/**/*",
+      "src/styles/**/*",
+      "electron/**/*",
+      "add-on/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "add-on",
+        "to": "add-on",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "asarUnpack": [
+      "add-on/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.png",
+      "publisherName": "TIIO"
+    },
+    "artifactName": "${productName}.${ext}",
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "icon": "build/icon.png",
+      "category": "public.app-category.music"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "build/icon.png",
+      "category": "AudioVideo"
+    },
+    "nsis": {
+      "artifactName": "${productName} Setup.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "installerSidebar": "build/nsis/installerSidebar.bmp",
+      "uninstallerSidebar": "build/nsis/uninstallerSidebar.bmp"
+    }
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "4.52.5"
+  }
+}

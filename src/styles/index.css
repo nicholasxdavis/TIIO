@@ -1,0 +1,15 @@
+/* TIIO - Offline Media Player Styles */
+
+/* Custom styles - @import must come first */
+@import './variables.css';
+@import './fonts.css';
+@import './titlebar.css';
+@import './global.css';
+@import './components.css';
+@import './player.css';
+
+/* Tailwind directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+

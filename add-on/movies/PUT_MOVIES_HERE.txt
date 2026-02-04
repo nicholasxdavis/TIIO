@@ -1,0 +1,27 @@
+🎬 DROP YOUR MOVIE FILES HERE
+
+Supported formats:
+- MP4, MKV, AVI, MOV, WMV, FLV, WebM, M4V, MPG, MPEG
+
+Any video file in this folder = MOVIE
+
+Examples:
+- inception.mkv
+- the matrix.mp4
+- interstellar 1080p.mkv
+
+You can organize by genre:
+movies/
+├── Action/
+│   └── inception.mkv
+├── Comedy/
+│   └── superbad.mp4
+└── Drama/
+    └── shawshank.mkv
+
+All video files in this folder will be categorized as MOVIES.
+
+
+
+
+

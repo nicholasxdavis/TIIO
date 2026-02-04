@@ -1,0 +1,27 @@
+/* Modern Streaming App Color Palette - Orange Theme */
+:root {
+    --primary: #e2742f; /* Orange */
+    --primary-hover: #f08545;
+    --primary-dark: #c9631f;
+    --secondary: #d4611c;
+    --bg-primary: #121212;
+    --bg-secondary: #181818;
+    --bg-tertiary: #282828;
+    --bg-hover: #1a1a1a;
+    --text-primary: #ffffff;
+    --text-secondary: #b3b3b3;
+    --text-tertiary: #6a6a6a;
+    --border-color: rgba(255, 255, 255, 0.1);
+    --sidebar-bg: #000000;
+    --card-bg: #181818;
+    --card-hover: #282828;
+    --gradient-primary: linear-gradient(135deg, #e2742f 0%, #f08545 100%);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+
+
+
+

@@ -1,0 +1,24 @@
+🎙️ DROP YOUR PODCAST FILES HERE
+
+Supported formats:
+- MP3, M4A, OGG
+
+Naming tips:
+- podcast name episode 1.mp3
+- show name ep 150.mp3
+- [any name].mp3
+
+You can organize in subfolders:
+podcasts/
+├── Joe Rogan/
+│   ├── episode 1.mp3
+│   └── episode 2.mp3
+└── The Daily/
+    └── ep 150.mp3
+
+All audio files in this folder will be categorized as PODCASTS.
+
+
+
+
+

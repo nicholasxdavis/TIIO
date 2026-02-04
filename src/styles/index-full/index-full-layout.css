@@ -1,0 +1,55 @@
+﻿/* Modern Layout Structure */
+.app-container {
+    display: flex;
+    height: calc(100vh - 32px);
+    margin-top: 32px;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    height: 100%;
+    background: var(--sidebar-bg);
+    padding: 24px 16px;
+    padding-top: 8px;
+    overflow-y: auto;
+    flex-shrink: 0;
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    overflow-y: auto;
+    background: var(--bg-primary);
+    padding: 24px 32px;
+    padding-top: 40px;
+    padding-bottom: 110px;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.main-content.drag-over {
+    background: rgba(226, 116, 47, 0.05);
+    border: 2px dashed var(--primary);
+}
+
+/* Full-screen preview pages */
+.page-content[style*="padding-top: 0"] {
+    margin: -40px -32px -110px;
+    padding: 40px 32px 110px;
+}
+
+.main-content.main-content--artist {
+    padding: 0 32px 110px;
+    transition: none;
+}
+
+.main-content.main-content--artist .artist-profile-page {
+    margin: -47px -32px 0;
+    padding: 0;
+}
+

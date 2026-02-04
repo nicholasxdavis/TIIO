@@ -1,0 +1,24 @@
+📖 DROP YOUR AUDIOBOOK FILES HERE
+
+Supported formats:
+- MP3, M4A, M4B (audiobook format), OGG
+
+Naming tips:
+- book name chapter 1.mp3
+- book name part 1.mp3
+- book name.m4b
+
+You can organize by book:
+audiobooks/
+├── Harry Potter/
+│   ├── chapter 1.mp3
+│   └── chapter 2.mp3
+└── Sapiens/
+    └── full book.m4b
+
+All audio files in this folder will be categorized as AUDIOBOOKS.
+
+
+
+
+

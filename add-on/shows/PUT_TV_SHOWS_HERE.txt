@@ -1,0 +1,38 @@
+📺 DROP YOUR TV SHOW FILES HERE
+
+Supported formats:
+- MP4, MKV, AVI, MOV, WMV, FLV, WebM, M4V, MPG, MPEG
+
+⚠️ IMPORTANT: Organize by show name in subfolders!
+
+Structure:
+shows/
+├── Breaking Bad/
+│   ├── s01e01.mkv
+│   ├── s01e02.mkv
+│   └── s02e01.mkv
+├── The Office/
+│   ├── 1x01.mkv
+│   └── 1x02.mkv
+└── Game of Thrones/
+    └── s01e01.mkv
+
+Episode naming patterns (all work):
+✅ s01e01.mkv
+✅ S1E1.mkv
+✅ 1x01.mkv
+✅ ep1s1.mkv
+
+TIIO will:
+- Group episodes by folder name (show name)
+- Sort by season and episode number
+- Track watch progress per episode
+- Show "Next Episode" button
+
+Each SUBFOLDER = One TV Show
+Episode files go inside their show folder!
+
+
+
+
+

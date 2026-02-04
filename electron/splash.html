@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading TIIO...</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #121212 0%, #1a1a1a 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            overflow: hidden;
+        }
+        
+        .splash-container {
+            text-align: center;
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        .logo {
+            font-size: 72px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #e2742f 0%, #f08545 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 24px;
+            letter-spacing: 2px;
+        }
+        
+        .subtitle {
+            color: #b3b3b3;
+            font-size: 16px;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+        
+        .loader {
+            width: 48px;
+            height: 48px;
+            border: 4px solid rgba(226, 116, 47, 0.2);
+            border-top-color: #e2742f;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="splash-container">
+        <div class="logo">TIIO</div>
+
+        <div class="loader"></div>
+    </div>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,22 @@
+🎥 DROP YOUR VIDEO FILES HERE
+
+Supported formats:
+- MP4, MKV, AVI, MOV, WMV, FLV, WebM, M4V, MPG, MPEG
+
+For casual videos, recordings, clips, etc.
+
+Examples:
+- vacation 2024.mp4
+- birthday party.mov
+- funny clip.mp4
+
+Difference from Movies:
+- Videos = casual content, clips, recordings
+- Movies = full-length films (use /movies/ folder)
+
+All video files in this folder will be categorized as VIDEOS.
+
+
+
+
+

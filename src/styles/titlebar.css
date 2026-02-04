@@ -1,0 +1,110 @@
+/* Custom Windows Title Bar */
+.title-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 32px;
+    background: #000000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    user-select: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100000;
+}
+
+.title-bar-drag-region {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    height: 100%;
+    -webkit-app-region: drag;
+    padding: 0 12px;
+}
+
+.title-bar-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.95);
+    letter-spacing: 0.5px;
+}
+
+.title-bar-controls {
+    display: flex;
+    height: 100%;
+    -webkit-app-region: no-drag;
+}
+
+.title-bar-button {
+    width: 46px;
+    height: 100%;
+    border: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.8);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+    font-size: 10px;
+    padding: 0;
+}
+
+.title-bar-button:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+}
+
+.title-bar-button:active {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.title-bar-close:hover {
+    background: #e81123;
+    color: #ffffff;
+}
+
+.title-bar-close:active {
+    background: #c50f1f;
+}
+
+.title-bar-button i {
+    font-size: 11px;
+}
+
+/* Adjust app container for title bar */
+.app-container {
+    margin-top: 32px;
+    height: calc(100vh - 32px);
+}
+
+/* Light theme support */
+[data-theme="light"] .title-bar {
+    background: #ffffff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .title-bar-title {
+    color: rgba(0, 0, 0, 0.9);
+}
+
+[data-theme="light"] .title-bar-button {
+    color: rgba(0, 0, 0, 0.7);
+}
+
+[data-theme="light"] .title-bar-button:hover {
+    background: rgba(0, 0, 0, 0.05);
+    color: rgba(0, 0, 0, 0.9);
+}
+
+[data-theme="light"] .title-bar-button:active {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .title-bar-close:hover {
+    background: #e81123;
+    color: #ffffff;
+}
+

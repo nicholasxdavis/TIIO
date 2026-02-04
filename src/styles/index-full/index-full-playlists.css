@@ -1,0 +1,263 @@
+﻿/* Spotify-Style Playlist Track Rows */
+.spotify-track-row {
+    display: grid;
+    grid-template-columns: 16px 1fr 110px 120px;
+    gap: 16px;
+    align-items: center;
+    padding: 6px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    color: #b3b3b3;
+    position: relative;
+}
+
+.spotify-track-row:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.spotify-track-row--active {
+    color: var(--primary);
+}
+
+.spotify-track-row--active:hover {
+    background-color: rgba(226, 116, 47, 0.1);
+}
+
+.spotify-track-number {
+    width: 16px;
+    text-align: center;
+    font-size: 14px;
+    color: #b3b3b3;
+    font-variant-numeric: tabular-nums;
+}
+
+.spotify-track-row:hover .spotify-track-number {
+    color: white;
+}
+
+.spotify-track-info {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.spotify-track-title {
+    font-size: 14px;
+    font-weight: 400;
+    color: white;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.spotify-track-artist {
+    font-size: 14px;
+    color: #b3b3b3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.spotify-track-row:hover .spotify-track-artist {
+    color: white;
+}
+
+.spotify-track-duration {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0;
+    font-size: 14px;
+    color: #b3b3b3;
+    font-variant-numeric: tabular-nums;
+}
+
+.spotify-track-date {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    font-size: 13px;
+    color: #b3b3b3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.spotify-track-remove {
+    background: transparent;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.spotify-track-row:hover .spotify-track-date {
+    color: white;
+}
+
+.spotify-track-date-text {
+    color: inherit;
+}
+
+.spotify-track-row.dragging {
+    opacity: 0.5;
+}
+
+.spotify-track-row.drag-over {
+    border-top: 2px solid var(--primary);
+}
+
+.spotify-track-cover {
+    position: relative;
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.spotify-track-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.spotify-track-row:hover .spotify-track-cover img {
+    transform: scale(1.04);
+    filter: brightness(0.7);
+}
+
+.spotify-track-cover-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+}
+
+.spotify-track-row:hover .spotify-track-cover-play {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.spotify-track-cover-play i {
+    font-size: 12px;
+    margin-left: 1px;
+}
+
+@media (max-width: 768px) {
+    .spotify-track-row {
+        grid-template-columns: 16px 1fr 90px;
+    }
+    
+    .spotify-track-date {
+        display: none;
+    }
+}
+
+/* Playlist Hero Background Gradient */
+#dynamicPlaylistHero {
+    transition: background 0.3s ease;
+}
+
+/* Playlist Cover Styles */
+#dynamicPlaylistCover {
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+#dynamicPlaylistCover:hover {
+    transform: scale(1.02);
+}
+
+#dynamicPlaylistCover:focus-visible {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.25);
+}
+
+.playlist-cover-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 0;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+}
+
+.playlist-cover-inner {
+    border-radius: 0 !important;
+}
+
+#dynamicPlaylistCover:hover .playlist-cover-overlay,
+#dynamicPlaylistCover:focus-visible .playlist-cover-overlay {
+    opacity: 1;
+}
+
+#podcastDetailHero,
+#audiobookDetailHero {
+    transition: background 0.3s ease;
+    height: 30vh;
+    min-height: 340px;
+    max-height: 500px;
+    background: linear-gradient(180deg, rgba(83,83,83,1) 0%, rgba(18,18,18,1) 100%);
+    position: relative;
+}
+
+#podcastDetailCover,
+#audiobookDetailCover {
+    transition: transform 0.2s ease;
+    cursor: default;
+    box-shadow: 0 4px 60px rgba(0,0,0,0.5);
+}
+
+#podcastDetailCover:hover,
+#audiobookDetailCover:hover {
+    transform: scale(1.02);
+}
+
+#podcastDetailCoverImage,
+#audiobookDetailCoverImage {
+    object-fit: cover;
+}
+
+.page-content--flush {
+    margin-top: -40px;
+    padding-top: 0 !important;
+}
+
+.page-detail-container {
+    padding: 48px 32px 40px;
+}
+
+@media (max-width: 768px) {
+    .page-detail-container {
+        padding: 36px 20px 32px;
+    }
+}
+
+#dynamicPlaylistTitle:focus,
+#dynamicPlaylistTitle:focus-visible {
+    outline: none;
+}
+

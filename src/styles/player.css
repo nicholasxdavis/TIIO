@@ -1,0 +1,472 @@
+/* Apple Music Style Bottom Player Bar */
+#bottomPlayerBar {
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 240px !important;
+    right: 0 !important;
+    width: calc(100% - 240px) !important;
+    height: 90px !important;
+    z-index: 10000 !important;
+    background: rgba(0, 0, 0, 0.85) !important;
+    backdrop-filter: blur(40px) saturate(180%) !important;
+    -webkit-backdrop-filter: blur(40px) saturate(180%) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    padding: 0 !important;
+    box-shadow: 0 -2px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Top Progress Bar */
+#topProgressBar {
+    width: 100%;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.15);
+    position: relative;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: height 0.2s ease;
+}
+
+#topProgressBar:hover {
+    height: 6px;
+}
+
+#topProgressBarFill {
+    height: 100%;
+    background: var(--primary, #ff6b6b);
+    width: 0%;
+    transition: width 0.1s linear;
+    position: relative;
+}
+
+#topProgressBarFill::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 10px;
+    height: 10px;
+    background: white;
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+#topProgressBar:hover #topProgressBarFill::after {
+    opacity: 1;
+}
+
+/* Main Player Content */
+#playerContent {
+    flex: 1;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 0 16px !important;
+    gap: 20px !important;
+}
+
+#playerContent > div {
+    display: flex !important;
+    align-items: center !important;
+}
+
+/* Left Section - Track Info */
+#playerLeft {
+    flex: 1 !important;
+    min-width: 180px !important;
+    max-width: 300px !important;
+}
+
+/* Center Section - Controls */
+#playerCenter {
+    flex: 0 0 auto !important;
+    gap: 12px !important;
+}
+
+/* Right Section - Volume & Queue */
+#playerRight {
+    flex: 1 !important;
+    justify-content: flex-end !important;
+    min-width: 180px !important;
+    max-width: 300px !important;
+    gap: 8px !important;
+}
+
+/* Album Art */
+#bottomPlayerArt {
+    width: 56px !important;
+    height: 56px !important;
+    border-radius: 4px !important;
+    flex-shrink: 0 !important;
+}
+
+/* Play Button - Apple Music Style */
+#playPauseBtn {
+    width: 40px !important;
+    height: 40px !important;
+    background: white !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+    border: none !important;
+    cursor: pointer !important;
+}
+
+#playPauseBtn:hover {
+    transform: scale(1.05) !important;
+}
+
+#playPauseBtn:active {
+    transform: scale(0.95) !important;
+}
+
+#playPauseIcon {
+    color: #000 !important;
+    font-size: 14px !important;
+}
+
+#playPauseIcon.fa-play {
+    margin-left: 2px !important;
+}
+
+/* Control Buttons */
+.control-btn {
+    color: rgba(255, 255, 255, 0.7) !important;
+    transition: color 0.2s ease !important;
+    background: transparent !important;
+    border: none !important;
+    cursor: pointer !important;
+    padding: 8px !important;
+}
+
+.control-btn:hover {
+    color: white !important;
+}
+
+.control-btn i {
+    font-size: 18px !important;
+}
+
+/* Volume Slider */
+#volumeSlider {
+    width: 100px !important;
+    height: 4px !important;
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    background: rgba(255, 255, 255, 0.2) !important;
+    border-radius: 2px !important;
+    outline: none !important;
+    position: relative !important;
+}
+
+#volumeSlider::-webkit-slider-runnable-track {
+    height: 4px !important;
+    background: linear-gradient(to right, white 0%, white var(--volume-percent, 80%), rgba(255, 255, 255, 0.2) var(--volume-percent, 80%), rgba(255, 255, 255, 0.2) 100%) !important;
+    border-radius: 2px !important;
+}
+
+#volumeSlider::-moz-range-track {
+    height: 4px !important;
+    background: rgba(255, 255, 255, 0.2) !important;
+    border-radius: 2px !important;
+}
+
+#volumeSlider::-moz-range-progress {
+    height: 4px !important;
+    background: white !important;
+    border-radius: 2px !important;
+}
+
+#volumeSlider::-webkit-slider-thumb {
+    -webkit-appearance: none !important;
+    appearance: none !important;
+    width: 12px !important;
+    height: 12px !important;
+    background: white !important;
+    border-radius: 50% !important;
+    cursor: pointer !important;
+    opacity: 0 !important;
+    transition: opacity 0.2s !important;
+    margin-top: -4px !important;
+}
+
+#volumeSlider:hover::-webkit-slider-thumb {
+    opacity: 1 !important;
+}
+
+#volumeSlider::-moz-range-thumb {
+    width: 12px !important;
+    height: 12px !important;
+    background: white !important;
+    border-radius: 50% !important;
+    cursor: pointer !important;
+    border: none !important;
+    opacity: 0 !important;
+    transition: opacity 0.2s !important;
+}
+
+#volumeSlider:hover::-moz-range-thumb {
+    opacity: 1 !important;
+}
+
+/* Active states for shuffle and repeat */
+#shuffleBtn.active,
+#repeatBtn.active {
+    color: var(--primary, #ff6b6b) !important;
+}
+
+#shuffleBtn.active i,
+#repeatBtn.active i {
+    color: var(--primary, #ff6b6b) !important;
+}
+
+/* Favorite button active state */
+#favoriteBtn.active i {
+    color: #ff6b6b !important;
+}
+
+#favoriteBtn.active .fa-heart::before {
+    content: "\f004" !important;
+}
+
+#progressBar {
+    background: var(--primary) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Premium Sliders - Always Visible */
+.seek-track {
+    position: relative;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: height 0.2s ease;
+    min-height: 6px;
+}
+
+.seek-track:hover {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+#progressBar {
+    background: var(--gradient-primary) !important;
+    height: 100% !important;
+    border-radius: 8px;
+    min-height: 6px;
+    box-shadow: 0 2px 8px rgba(212, 97, 28, 0.5) !important;
+}
+
+input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+    width: 100%;
+    outline: none;
+    height: 6px;
+    position: relative;
+    z-index: 10;
+}
+
+input[type="range"]::-webkit-slider-track {
+    background: rgba(255, 255, 255, 0.2);
+    height: 6px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+input[type="range"]:hover::-webkit-slider-track {
+    background: rgba(255, 255, 255, 0.25);
+    height: 8px;
+}
+
+input[type="range"]::-moz-range-track {
+    background: rgba(255, 255, 255, 0.2);
+    height: 6px;
+    border-radius: 8px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    background: white;
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+input[type="range"]:hover::-webkit-slider-thumb {
+    opacity: 1;
+}
+
+input[type="range"]::-moz-range-thumb {
+    background: white;
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+input[type="range"]:hover::-moz-range-thumb {
+    opacity: 1;
+}
+
+input[type="range"]:active::-webkit-slider-thumb,
+input[type="range"]:active::-moz-range-thumb {
+    transform: scale(1.15);
+}
+
+/* Light theme support for bottom player bar */
+[data-theme="light"] #bottomPlayerBar {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15), 0 0 40px rgba(212, 97, 28, 0.1) !important;
+}
+
+[data-theme="light"] #topProgressBar {
+    background: rgba(0, 0, 0, 0.15) !important;
+}
+
+[data-theme="light"] .control-btn {
+    color: rgba(0, 0, 0, 0.7) !important;
+}
+
+[data-theme="light"] .control-btn:hover {
+    color: rgba(0, 0, 0, 1) !important;
+}
+
+[data-theme="light"] #playPauseBtn {
+    background: rgba(0, 0, 0, 0.9) !important;
+}
+
+[data-theme="light"] #playPauseIcon {
+    color: white !important;
+}
+
+[data-theme="light"] #currentTrackName {
+    color: rgba(0, 0, 0, 0.9) !important;
+}
+
+[data-theme="light"] #currentArtist,
+[data-theme="light"] #currentTime,
+[data-theme="light"] #totalDuration {
+    color: rgba(0, 0, 0, 0.5) !important;
+}
+
+[data-theme="light"] #volumeSlider {
+    background: rgba(0, 0, 0, 0.2) !important;
+}
+
+[data-theme="light"] #volumeSlider::-webkit-slider-runnable-track {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.9) var(--volume-percent, 80%), rgba(0, 0, 0, 0.2) var(--volume-percent, 80%), rgba(0, 0, 0, 0.2) 100%) !important;
+}
+
+[data-theme="light"] #volumeSlider::-webkit-slider-thumb {
+    background: rgba(0, 0, 0, 0.9) !important;
+}
+
+[data-theme="light"] #volumeSlider::-moz-range-thumb {
+    background: rgba(0, 0, 0, 0.9) !important;
+}
+
+[data-theme="light"] #volumeSlider::-moz-range-progress {
+    background: rgba(0, 0, 0, 0.9) !important;
+}
+
+[data-theme="light"] #topProgressBarFill::after {
+    background: rgba(0, 0, 0, 0.9) !important;
+}
+
+[data-theme="light"] .seek-track {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] .seek-track:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="light"] input[type="range"]::-webkit-slider-track {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="light"] input[type="range"]:hover::-webkit-slider-track {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="light"] input[type="range"]::-moz-range-track {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive Player */
+@media (max-width: 768px) {
+    #bottomPlayerBar {
+        left: 200px !important;
+        width: calc(100% - 200px) !important;
+        height: auto !important;
+        min-height: 90px !important;
+    }
+    #playerContent {
+        flex-wrap: wrap !important;
+        padding: 12px 16px !important;
+    }
+    #playerLeft {
+        max-width: 100% !important;
+    }
+    #playerRight {
+        display: none !important;
+    }
+}
+
+@media (max-width: 640px) {
+    #bottomPlayerBar {
+        left: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 110px !important;
+    }
+    #playerContent {
+        padding: 8px 12px 12px !important;
+    }
+    #playerCenter {
+        order: 3 !important;
+        width: 100% !important;
+        justify-content: center !important;
+        margin-top: 12px !important;
+        gap: 16px !important;
+    }
+    #playerLeft {
+        width: 100% !important;
+        max-width: 100% !important;
+        order: 1 !important;
+    }
+    #bottomPlayerArt {
+        width: 48px !important;
+        height: 48px !important;
+    }
+    .control-btn i {
+        font-size: 20px !important;
+    }
+    #playPauseBtn {
+        width: 44px !important;
+        height: 44px !important;
+    }
+    #playPauseIcon {
+        font-size: 16px !important;
+    }
+}
+

@@ -1,0 +1,109 @@
+﻿/* Modern Streaming App Color Palette - Orange Theme */
+:root {
+    --primary: #e2742f; /* Orange */
+    --primary-hover: #f08545;
+    --primary-dark: #c9631f;
+    --secondary: #d4611c;
+    --bg-primary: #121212;
+    --bg-secondary: #181818;
+    --bg-tertiary: #282828;
+    --bg-hover: #1a1a1a;
+    --text-primary: #ffffff;
+    --text-secondary: #b3b3b3;
+    --text-tertiary: #6a6a6a;
+    --border-color: rgba(255, 255, 255, 0.1);
+    --sidebar-bg: #000000;
+    --card-bg: #181818;
+    --card-hover: #282828;
+    --gradient-primary: linear-gradient(135deg, #e2742f 0%, #f08545 100%);
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* Geist Font Family */
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist-ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Geist';
+    src: url('fonts/Geist-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+* {
+    font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    box-sizing: border-box;
+}
+
+.settings-action-button {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+.settings-action-button:hover {
+    background: var(--primary-hover);
+    color: #ffffff;
+}
+
+.settings-action-button i {
+    color: currentColor;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow: hidden;
+}
+
