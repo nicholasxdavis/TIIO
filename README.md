@@ -12,7 +12,7 @@ TIIO is a Windows desktop application that indexes the media collections you alr
 
 </div>
 
-### Why TIIO?
+### Why TIIO??
 
 Most media platforms assume you’re always online and always streaming. TIIO is built for people who already own their media and want **speed, control, and zero dependencies**.
 
